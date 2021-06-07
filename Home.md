@@ -6,7 +6,7 @@ De wiki heeft de volgende doelstellingen:
 
 2.) Helpen om jouw fysieke dragers van digitale informatie te identificeren, schades aan de drager of data vast te stellen en laten zien je kunt doen om de data veilig te stellen. 
 
-Heb je vragen of opmerkingen over deze wiki, neem contact op met Marcel Ras van het Netwerk Digitaal Erfgoed via info@netwerkdigitaalerfgoed.nl. 
+Heb je vragen of opmerkingen over deze wiki, neem contact op met het Netwerk Digitaal Erfgoed via info@netwerkdigitaalerfgoed.nl. 
 
 ***
 
