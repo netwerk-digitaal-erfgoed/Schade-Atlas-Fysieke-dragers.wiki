@@ -12,13 +12,13 @@ Heb je vragen of opmerkingen over deze wiki, neem contact op met het Netwerk Dig
 
 Hieronder vind je informatie over de volgende onderwerpen (of scroll de pagina door en je komt vanzelf langs alle informatie): 
 
-[Fysieke dragers zijn geen veilig opslagmedium voor de lange termijn](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/wiki/Home/_edit#geen-veilig-opslagmedium)
+[Fysieke dragers zijn geen veilig opslagmedium voor de lange termijn](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Home/_edit#geen-veilig-opslagmedium)
 
-[Het landelijk onderzoek naar bedreigd digitaal erfgoed op fysieke dragers](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/wiki/Home/_edit#landelijk-onderzoek-naar-bedreigd-digitaal-erfgoed-op-fysieke-dragers)
+[Het landelijk onderzoek naar bedreigd digitaal erfgoed op fysieke dragers](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Home/_edit#landelijk-onderzoek-naar-bedreigd-digitaal-erfgoed-op-fysieke-dragers)
 
-[Een stappenplan voor het veiligstellen van data op de dragers](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/wiki/Home/_edit#stappenplan-veiligstellen-van-data-op-de-drager)
+[Een stappenplan voor het veiligstellen van data op de dragers](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Home/_edit#stappenplan-veiligstellen-van-data-op-de-drager)
 
-[De categorien dragers met per type drager informatie en handleidingen om de drager uit te lezen](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/wiki/Home/_edit#categorie%C3%ABn)
+[De categorien dragers met per type drager informatie en handleidingen om de drager uit te lezen](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Home/_edit#categorie%C3%ABn)
 
 ***
 
