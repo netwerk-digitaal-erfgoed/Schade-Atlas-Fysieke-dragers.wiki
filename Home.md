@@ -110,6 +110,6 @@ Met het uitlezen van de data ben je er niet. De data moet duurzaam toegankelijk 
 Hieronder kun je naar de verschillende categorieën dragers navigeren. Per categorie zijn de meestvoorkomende type dragers opgenomen.
 
 ## Categorieën:
-* [Optische dragers](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers-/wiki/Optische-dragers)
-* [Magnetische dragers](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers-/wiki/Magnetische-dragers)
-* [Elektronische dragers](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers-/wiki/Elektronische-dragers)
+* [Optische dragers](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Optische-dragers)
+* [Magnetische dragers](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Magnetische-dragers)
+* [Elektronische dragers](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Elektronische-dragers)
