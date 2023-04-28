@@ -24,7 +24,7 @@ Hieronder vind je informatie over de volgende onderwerpen (of scroll de pagina d
 
 Bekijk onderstaande infographic en je ziet in een oogopslag dat data storage op fysieke dragers constant in beweging is. Informatie op schrift kunnen we honderden of duizenden jaren bewaren (denk aan kleitabletten), maar van digitale informatie is dit allerminst zeker. Helemaal als het is opgeslagen op een fysieke drager.
 
-![](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/blob/img/the-evolution-of-data-storage_533346fa736ef_w1500_2.jpg)
+![](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/blob/img/the-evolution-of-data-storage_533346fa736ef_w1500_2.jpg)
 
 https://visual.ly/community/Infographics/business/evolution-data-storage
 
