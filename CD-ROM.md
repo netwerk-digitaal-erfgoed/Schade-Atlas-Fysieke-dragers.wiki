@@ -30,7 +30,7 @@ Let op: Deze oplossingen zijn generiek, maar geen one-size-fits-all. Er zijn alt
 
 1 beeld zegt vaak meer dan 1000 woorden. Wil je bovenstaande in de praktijk brengen, maar vraagt dit om nog wat extra uitleg? Neem dan contact op met een specialist van Koninklijke Bibliotheek via ___
 
-Nadat je de informatie van de drager hebt uitgelezen is de volgende stap het preserveren ervan. Hiervoor is het noodzakelijk een digitale beheeromgeving in te richten. Een goed startpunt om dit te realiseren is de NDE website [www.wegwijzerduurzaamheidsbeleid.nl](https://kennis.cultureelerfgoed.nl/index.php/Thema/Wegwijzer_duurzaamheidsbeleid).
+Nadat je de informatie van de drager hebt uitgelezen is de volgende stap het preserveren ervan. Hiervoor is het noodzakelijk een digitale beheeromgeving in te richten. Een goed startpunt om dit te realiseren is de NDE website [Wegwijzer Duurzaamheidsbeleid](https://kennis.cultureelerfgoed.nl/index.php/Thema/Wegwijzer_duurzaamheidsbeleid).
 
 ## Onderhoud en opslag
 
