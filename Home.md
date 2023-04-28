@@ -38,7 +38,7 @@ Het bewustzijn van de gevaren van opslag op fysieke dragers wordt gelukkig steed
 Onderstaande infographic laat zien hoe onzeker en risicovol storage op fysieke dragers is. Voor archiveringsdoeleinden zeer ongeschikt. Zoals de infographic laat zien gaan dragers van hetzelfde type (bijvoorbeeld een diskette) ook niet even lang mee. Dit kan allerlei oorzaken hebben. Zie daarvoor de pagina's over 'schades' en 'onderhoud en opslag' in deze wiki. Daarnaast is het zo dat de drager zelf wellicht nog 30  jaar meegaat, maar men ook nog over de mogelijkheden dient te beschikken om de informatie op de drager uit te lezen en correct weer te geven. Voor  de  lange  termijn  leesbaarheid  kan de  levensduur  van  de technologie een grotere bedreiging zijn dan de levensduur van de dragers zelf.
 
 
-![](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/blob/master/storage-media-lifespan2.jpg)
+![](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/blob/master/storage-media-lifespan2.jpg)
 
 https://coolinfographics.com/blog/2012/8/14/the-lifespan-of-storage-media.html
 
@@ -56,7 +56,7 @@ In deze wiki geven we beschrijvingen van de meest voorkomende dragers volgens he
 
 ### 0. Duurzaamheidsbeleid
 
-Nog voor dat je aan de slag kunt gaan met de stappen om je data veilig te stellen is het van belang dat jouw organisatie is ingericht op duurzame toegankelijkheid. Zonder goed beleid zijn het incidentele reddingspogingen, maar geen structurele oplossingen. Het belang van duurzaamheidsbeleid blijkt duidelijk uit het onderzoek naar '[bedreigd digitaal erfgoed op fysieke dragers](https://www.netwerkdigitaalerfgoed.nl/news/5-alarmerende-feiten-over-digitaal-erfgoed-op-fysieke-dragers/)'. Erfgoedinstellingen die beschikken over duurzaamheidsbeleid hebben meer inzicht in het aantal dragers dat ze bezitten, weten beter wat erop staat en zijn beter in staat om de informatie veilig te stellen dan organisaties zonder duurzaamheidsbeleid. Het helpt je te focussen en voorkomen dat erfgoedmateriaal verloren gaat, zoals [deze website](https://www.atlasofdigitaldamages.info/) met illustere voorbeelden laat zien. Het NDE heeft een wegwijzer opgezet die jou helpt bij het opzetten van duurzaamheidsbeleid. Kijk hiervoor op [www.wegwijzerduurzaamheidsbeleid.nl](https://kennis.cultureelerfgoed.nl/index.php/Thema/Wegwijzer_duurzaamheidsbeleid). 
+Nog voor dat je aan de slag kunt gaan met de stappen om je data veilig te stellen is het van belang dat jouw organisatie is ingericht op duurzame toegankelijkheid. Zonder goed beleid zijn het incidentele reddingspogingen, maar geen structurele oplossingen. Het belang van duurzaamheidsbeleid blijkt duidelijk uit het onderzoek naar '[bedreigd digitaal erfgoed op fysieke dragers](https://www.netwerkdigitaalerfgoed.nl/news/5-alarmerende-feiten-over-digitaal-erfgoed-op-fysieke-dragers/)'. Erfgoedinstellingen die beschikken over duurzaamheidsbeleid hebben meer inzicht in het aantal dragers dat ze bezitten, weten beter wat erop staat en zijn beter in staat om de informatie veilig te stellen dan organisaties zonder duurzaamheidsbeleid. Het helpt je te focussen en voorkomen dat erfgoedmateriaal verloren gaat, zoals [deze website](https://www.atlasofdigitaldamages.info/) met illustere voorbeelden laat zien. Het NDE heeft een wegwijzer opgezet die jou helpt bij het opzetten van duurzaamheidsbeleid. Kijk hiervoor op [Wegwijzer Duurzaamheidsbeleid.nl](https://kennis.cultureelerfgoed.nl/index.php/Thema/Wegwijzer_duurzaamheidsbeleid). 
 
 ### 1. Herken de drager 
 
