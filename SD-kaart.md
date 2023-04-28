@@ -15,13 +15,13 @@ De SD kaart werd ontwikkeld door een coalitie van SanDisk, Panasonic en Toshiba 
 
 Bovenstaande beschrijving is afkomstig van de [wiki van Project CEST](https://www.projectcest.be/wiki/Publicatie:Handleiding_Verouderde_Dragers_Herkennen) over het herkennen van verouderde dragers
 
-![](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/blob/master/rechtenvrije%20afb%20sd.JPG)
+![](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/blob/master/rechtenvrije%20afb%20sd.JPG)
 
 ## Veiligstellen van data op de drager
 
 Geen enkele fysieke drager is geschikt voor lange termijn opslag. Op korte of lange termijn zal de informatie op de drager dus veiliggesteld moeten worden. Hoe eerder hiermee begonnen wordt, hoe groter de kans op succes. 
 
-Om een SD kaart uit te kunnen lezen is hardware en software nodig. De hardware omvat een SD flash drive. Meest gangbaar is om software te gebruiken die geschikt is om 'disk images' te maken, bijvoorbeeld BitCutator. Lees de uitleg [hier](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/wiki/Disk-Imaging). 
+Om een SD kaart uit te kunnen lezen is hardware en software nodig. De hardware omvat een SD flash drive. Meest gangbaar is om software te gebruiken die geschikt is om 'disk images' te maken, bijvoorbeeld BitCutator. Lees de uitleg [hier](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Disk-Imaging). 
 
 **Nog geen workflows beschikbaar**
 
@@ -29,7 +29,7 @@ Let op: Deze oplossingen zijn generiek, maar geen one-size-fits-all. Er zijn alt
 
 1 beeld zegt vaak meer dan 1000 woorden. Wil je bovenstaande in de praktijk brengen, maar vraagt dit om nog wat extra uitleg? Neem dan contact op met een specialist van ____
 
-Nadat je de informatie van de drager hebt uitgelezen is de volgende stap het preserveren ervan. Hiervoor is het noodzakelijk een digitale beheeromgeving in te richten. Een goed startpunt om dit te realiseren is de NDE website [www.wegwijzerduurzaamheidsbeleid.nl](www.wegwijzerduurzaamheidsbeleid.nl).
+Nadat je de informatie van de drager hebt uitgelezen is de volgende stap het preserveren ervan. Hiervoor is het noodzakelijk een digitale beheeromgeving in te richten. Een goed startpunt om dit te realiseren is de NDE website [Wegwijzer Duurzaamheidsbeleid](https://kennis.cultureelerfgoed.nl/index.php/Thema/Wegwijzer_duurzaamheidsbeleid).
 
 ## Onderhoud en opslag
 
