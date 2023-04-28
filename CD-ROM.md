@@ -12,7 +12,7 @@ cd-rom werd ontwikkeld door Sony en Philips en is een uitbreiding van het Compac
 
 Bovenstaande beschrijving is afkomstig van de [wiki van Project CEST](https://www.projectcest.be/wiki/Publicatie:Handleiding_Verouderde_Dragers_Herkennen) over het herkennen van verouderde dragers
 
-![](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/blob/master/rechtenvrije%20afb%20cdrom.JPG)
+![](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/blob/master/rechtenvrije%20afb%20cdrom.JPG)
 
 ## Veiligstellen van data op de drager
 
@@ -30,12 +30,12 @@ Let op: Deze oplossingen zijn generiek, maar geen one-size-fits-all. Er zijn alt
 
 1 beeld zegt vaak meer dan 1000 woorden. Wil je bovenstaande in de praktijk brengen, maar vraagt dit om nog wat extra uitleg? Neem dan contact op met een specialist van Koninklijke Bibliotheek via ___
 
-Nadat je de informatie van de drager hebt uitgelezen is de volgende stap het preserveren ervan. Hiervoor is het noodzakelijk een digitale beheeromgeving in te richten. Een goed startpunt om dit te realiseren is de NDE website [www.wegwijzerduurzaamheidsbeleid.nl](www.wegwijzerduurzaamheidsbeleid.nl).
+Nadat je de informatie van de drager hebt uitgelezen is de volgende stap het preserveren ervan. Hiervoor is het noodzakelijk een digitale beheeromgeving in te richten. Een goed startpunt om dit te realiseren is de NDE website [www.wegwijzerduurzaamheidsbeleid.nl](https://kennis.cultureelerfgoed.nl/index.php/Thema/Wegwijzer_duurzaamheidsbeleid).
 
 ## Onderhoud en opslag
 
-Zoals aangegeven is geen enkele fysieke drager een veilig medium voor lange termijn opslag. Maak er dus werk van om de informatie op je drager veilig te stellen. Is dit niet direct mogelijk? Gebruik dan [de tips voor opslag en onderhoud van het materiaal](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/wiki/Optische-dragers:-Onderhoud-en-opslag).  
+Zoals aangegeven is geen enkele fysieke drager een veilig medium voor lange termijn opslag. Maak er dus werk van om de informatie op je drager veilig te stellen. Is dit niet direct mogelijk? Gebruik dan [de tips voor opslag en onderhoud van het materiaal](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Optische-dragers:-Onderhoud-en-opslag).  
 
 ## Voorkomende schades
 
-Kun je de cd-rom niet uitlezen of krijg je foutmeldingen bij het uitlezen? Dat kan te maken hebben met (onzichtbare) schades. Kijk hiervoor op [deze pagina](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/wiki/Optische-dragers:-Schades)
+Kun je de cd-rom niet uitlezen of krijg je foutmeldingen bij het uitlezen? Dat kan te maken hebben met (onzichtbare) schades. Kijk hiervoor op [deze pagina](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Optische-dragers:-Schades)
