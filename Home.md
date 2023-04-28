@@ -56,12 +56,12 @@ In deze wiki geven we beschrijvingen van de meest voorkomende dragers volgens he
 
 ### 0. Duurzaamheidsbeleid
 
-Nog voor dat je aan de slag kunt gaan met de stappen om je data veilig te stellen is het van belang dat jouw organisatie is ingericht op duurzame toegankelijkheid. Zonder goed beleid zijn het incidentele reddingspogingen, maar geen structurele oplossingen. Het belang van duurzaamheidsbeleid blijkt duidelijk uit het onderzoek naar '[bedreigd digitaal erfgoed op fysieke dragers](https://www.netwerkdigitaalerfgoed.nl/news/5-alarmerende-feiten-over-digitaal-erfgoed-op-fysieke-dragers/)'. Erfgoedinstellingen die beschikken over duurzaamheidsbeleid hebben meer inzicht in het aantal dragers dat ze bezitten, weten beter wat erop staat en zijn beter in staat om de informatie veilig te stellen dan organisaties zonder duurzaamheidsbeleid. Het helpt je te focussen en voorkomen dat erfgoedmateriaal verloren gaat, zoals [deze website](https://www.atlasofdigitaldamages.info/) met illustere voorbeelden laat zien. Het NDE heeft een wegwijzer opgezet die jou helpt bij het opzetten van duurzaamheidsbeleid. Kijk hiervoor op [www.wegwijzerduurzaamheidsbeleid.nl](www.wegwijzerduurzaamheidsbeleid.nl). 
+Nog voor dat je aan de slag kunt gaan met de stappen om je data veilig te stellen is het van belang dat jouw organisatie is ingericht op duurzame toegankelijkheid. Zonder goed beleid zijn het incidentele reddingspogingen, maar geen structurele oplossingen. Het belang van duurzaamheidsbeleid blijkt duidelijk uit het onderzoek naar '[bedreigd digitaal erfgoed op fysieke dragers](https://www.netwerkdigitaalerfgoed.nl/news/5-alarmerende-feiten-over-digitaal-erfgoed-op-fysieke-dragers/)'. Erfgoedinstellingen die beschikken over duurzaamheidsbeleid hebben meer inzicht in het aantal dragers dat ze bezitten, weten beter wat erop staat en zijn beter in staat om de informatie veilig te stellen dan organisaties zonder duurzaamheidsbeleid. Het helpt je te focussen en voorkomen dat erfgoedmateriaal verloren gaat, zoals [deze website](https://www.atlasofdigitaldamages.info/) met illustere voorbeelden laat zien. Het NDE heeft een wegwijzer opgezet die jou helpt bij het opzetten van duurzaamheidsbeleid. Kijk hiervoor op [www.wegwijzerduurzaamheidsbeleid.nl](https://kennis.cultureelerfgoed.nl/index.php/Thema/Wegwijzer_duurzaamheidsbeleid). 
 
 ### 1. Herken de drager 
 
 De eerste stap is natuurlijk; weten wat je in huis hebt. Om je fysieke drager te herkennen heeft het Vlaamse Meemoo op het kennisplatform Cultureel ErfgoedStandaarden Toolbox (CEST) een pagina gepubliceerd waar verschillende dragers aan bod komen. Op basis van plaatjes en tekst kun je [jouw drager herkennen](https://www.projectcest.be/wiki/Publicatie:Handleiding_Verouderde_Dragers_Herkennen). Deze pagina is vooral voor de meest voorkomende dragers opgesteld.
-Heb je wat meer exoten in je collectie? Het [online 'Museum of Obsolete Media'](https://obsoletemedia.org/) bevat een webcollectie met beschrijvingen van 650 fysieke dragers. Of kijk op [Mediapedia: Physical Format Carrier Resource](https://mediapedia.nla.gov.au/home.php?-link=Home); een initiatief van de National Library of Australia. De database bevat beschrijvingen van 747 fysieke dragers.
+Heb je wat meer exoten in je collectie? Het [online 'Museum of Obsolete Media'](https://obsoletemedia.org/) bevat een webcollectie met beschrijvingen van 650 fysieke dragers. Of kijk op [Mediapedia: Physical Format Carrier Resource](https://www.nla.gov.au/mediapedia); een initiatief van de National Library of Australia. De database bevat beschrijvingen van 747 fysieke dragers.
 
 ### 2. Stel prioriteiten
 
@@ -81,7 +81,7 @@ Stel op basis van deze vragen een prioriteitenlijst op van dragers waarvan je de
 
 Vervolgens onderzoek je per drager de verwachtte levensduur:
 
-De Digital Preservation Coalition heeft in haar Global List of Digitally Endangered Species – [The Bitlist](https://www.dpconline.org/our-work/bit-list/portable-media),  de specifieke risico's van opslag op 'portable media' benoemd. Al 'deze portable media' zijn benoemd als 'endangered' of 'critically endangered' en dus ongeschikt om informatie voor lange termijn op te bewaren. Per type drager is een aanduiding gegeven van de levensduur. Deze levensduur is een indicatie en is sterk afhankelijk van bewaaromstandigheden en kwaliteit van de drager. De aanduiding van levensduur in de bitlist kan je echter wel helpen bij het opstellen van de prioriteitenlijst. 
+De Digital Preservation Coalition heeft in haar Global List of Digitally Endangered Species – [The Bitlist](https://www.dpconline.org/digipres/champion-digital-preservation/bit-list),  de specifieke risico's van opslag op 'portable media' benoemd. Al 'deze portable media' zijn benoemd als 'endangered' of 'critically endangered' en dus ongeschikt om informatie voor lange termijn op te bewaren. Per type drager is een aanduiding gegeven van de levensduur. Deze levensduur is een indicatie en is sterk afhankelijk van bewaaromstandigheden en kwaliteit van de drager. De aanduiding van levensduur in de bitlist kan je echter wel helpen bij het opstellen van de prioriteitenlijst. 
 
 * c. zijn er zichtbare schades aan de drager
  
@@ -103,8 +103,6 @@ Als het je als instelling zelf niet lukt om de inhoud van de drager uit te lezen
 * De publieksruimte van de Koninklijke Bibliotheek: Je hebt hier de mogelijkheid om data van de meest gangbare dragers ( in ieder geval de dragers beschreven in deze wiki) uit te lezen. Via een beveiligde online verbinding kun je de uitgelezen data downloaden en in je eigen beheeromgeving veiligstellen. (Deze straat is in oprichting en naar verwachting najaar 2021 beschikbaar). 
 * Het [Digital Repair Cafe](https://automatic-ingest-digital-archives.github.io/Digital-Repair-Cafe/) in Gent (Vlaanderen): Het NDE en Meemoo maken van elkaars kennis en expertise gebruik om erfgoedinstellingen in Nederland en Belgie te helpen. Download **[hier](https://docs.google.com/spreadsheets/d/1pHMxuXhtgddlfF7JHfE6gS8JwByIXrVscXJZPcKQd4o/edit#gid=0)** het aanmeldingsformulier
 
-De verwerkingsstraten voldoen aan **[deze vereisten](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/blob/master/Aanwijzingen%20inrichting%20zelfverwerkingsstraat%20fysieke%20dragers%20van%20digitale%20informatie.docx)**.
-
 ### 4. Stel de informatie op de drager veilig
 
 Met het uitlezen van de data ben je er niet. De data moet duurzaam toegankelijk worden gemaakt. Daartoe is het opstellen van duurzaamheidsbeleid de eerste stap. Kijk ook eens op [deze pagina](https://coptr.digipres.org/Main_Page) voor diverse tooling rondom preservering
@@ -112,6 +110,6 @@ Met het uitlezen van de data ben je er niet. De data moet duurzaam toegankelijk 
 Hieronder kun je naar de verschillende categorieën dragers navigeren. Per categorie zijn de meestvoorkomende type dragers opgenomen.
 
 ## Categorieën:
-* [Optische dragers](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers-/wiki/Optische-dragers)
-* [Magnetische dragers](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers-/wiki/Magnetische-dragers)
-* [Elektronische dragers](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers-/wiki/Elektronische-dragers)
+* [Optische dragers](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers-/wiki/Optische-dragers)
+* [Magnetische dragers](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers-/wiki/Magnetische-dragers)
+* [Elektronische dragers](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers-/wiki/Elektronische-dragers)
