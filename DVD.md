@@ -12,13 +12,13 @@ Er bestaat ook een kleinere versie die geschikt was voor camcorders.
 
 Bovenstaande beschrijving is afkomstig van de [wiki van Project CEST](https://www.projectcest.be/wiki/Publicatie:Handleiding_Verouderde_Dragers_Herkennen) over het herkennen van verouderde dragers
 
-![](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/blob/master/rechtenvrije%20afd%20dvd.JPG)
+![](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/blob/master/rechtenvrije%20afd%20dvd.JPG)
 
 ## Veiligstellen van data op de drager
 
 Geen enkele fysieke drager is geschikt voor lange termijn opslag. Op korte of lange termijn zal de informatie op de drager dus veiliggesteld moeten worden. Hoe eerder hiermee begonnen wordt, hoe groter de kans op succes.
 
-Om een dvd uit te kunnen lezen is hardware en software nodig. De hardware omvat een drive voor optische discs. Dit kan zowel een intern als een externe drive zijn. Daarnaast is er software nodig om disk images te maken. Lees de uitleg [hier](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/wiki/Disk-Imaging). 
+Om een dvd uit te kunnen lezen is hardware en software nodig. De hardware omvat een drive voor optische discs. Dit kan zowel een intern als een externe drive zijn. Daarnaast is er software nodig om disk images te maken. Lees de uitleg [hier](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Disk-Imaging). 
 
 Enkele organisaties in het Netwerk hebben verwerkingsstraten ingericht om dvd's uit te lezen en disk images te maken. Twee van deze organisaties (de Koninklijke Bibliotheek en Memoo) hebben hun workflow vastgelegd, zodat andere erfgoedinstellingen deze opzet kunnen nabouwen. Dit vereist wel enige technische kennis. Hieronder de verwijzingen naar deze workflows:
 
@@ -30,13 +30,13 @@ Let op: Deze oplossingen zijn generiek, maar geen one-size-fits-all. Er zijn alt
 
 1 beeld zegt vaak meer dan 1000 woorden. Wil je bovenstaande in de praktijk brengen, maar vraagt dit om nog wat extra uitleg? Neem dan contact op met een specialist van de Koninklijke Bibliotheek via ___
 
-Nadat je de informatie van de drager hebt uitgelezen is de volgende stap het preserveren ervan. Hiervoor is het noodzakelijk een digitale beheeromgeving in te richten. Een goed startpunt om dit te realiseren is de NDE website www.wegwijzerduurzaamheidsbeleid.nl.
+Nadat je de informatie van de drager hebt uitgelezen is de volgende stap het preserveren ervan. Hiervoor is het noodzakelijk een digitale beheeromgeving in te richten. Een goed startpunt om dit te realiseren is de NDE website [wegwijzerduurzaamheidsbeleid](https://kennis.cultureelerfgoed.nl/index.php/Thema/Wegwijzer_duurzaamheidsbeleid)
 
 ## Onderhoud en opslag
 
-Zoals aangegeven is geen enkele fysieke drager een veilig medium voor lange termijn opslag. Maak er dus werk van om de informatie op je drager veilig te stellen. Is dit niet direct mogelijk? Gebruik dan [de tips voor opslag en onderhoud van het materiaal](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/wiki/Optische-dragers:-Onderhoud-en-opslag).  
+Zoals aangegeven is geen enkele fysieke drager een veilig medium voor lange termijn opslag. Maak er dus werk van om de informatie op je drager veilig te stellen. Is dit niet direct mogelijk? Gebruik dan [de tips voor opslag en onderhoud van het materiaal](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Optische-dragers:-Onderhoud-en-opslag).  
 
 ## Voorkomende schades
 
-Kun je de cd-rom niet uitlezen of krijg je foutmeldingen bij het uitlezen? Dat kan te maken hebben met (onzichtbare) schades. Kijk hiervoor op [deze pagina](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/wiki/Optische-dragers:-Schades)
+Kun je de cd-rom niet uitlezen of krijg je foutmeldingen bij het uitlezen? Dat kan te maken hebben met (onzichtbare) schades. Kijk hiervoor op [deze pagina](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Optische-dragers:-Schades)
 
