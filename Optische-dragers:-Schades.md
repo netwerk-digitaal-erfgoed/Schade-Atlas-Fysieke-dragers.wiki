@@ -2,7 +2,7 @@
 
 Als gevolg van aantasting van de drager kan beschadiging ontstaan. Deze aantasting kan ontstaan door krassen of verontreiniging, maar ook door slijtage gedurende de tijd. Bewaaromstandigheden spelen zeker een rol, maar optische dragers zoals cd-roms zijn geen opslagmedium voor de lange termijn. In onderstaand figuur zie je de verschillende lagen per type disk. Bij disk rot zit er beschadiging in de lagen onder de beschermende coating
 
-![](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/blob/master/layers.JPG)
+![](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/blob/master/layers.JPG)
 
 Bovenstaande figuur is afkomstig uit het onderzoek: [CHARACTERIZING OPTICAL DISC LONGEVITY AT THE LIBRARY OF CONGRESS  by JENNIFER A. WADE AND MICHELE YOUKET](http://resources.culturalheritage.org/emg-review/wp-content/uploads/sites/15/2016/07/Vol-1_Ch-13_Wade_Youket.pdf)
 
