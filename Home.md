@@ -12,7 +12,7 @@ Heb je vragen of opmerkingen over deze wiki, neem contact op met het Netwerk Dig
 
 Hieronder vind je informatie over de volgende onderwerpen (of scroll de pagina door en je komt vanzelf langs alle informatie): 
 
-[Fysieke dragers zijn geen veilig opslagmedium voor de lange termijn](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Home/_edit#geen-veilig-opslagmedium)
+[Fysieke dragers zijn geen veilig opslagmedium voor de lange termijn](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Home/#geen-veilig-opslagmedium)
 
 [Het landelijk onderzoek naar bedreigd digitaal erfgoed op fysieke dragers](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Home/_edit#landelijk-onderzoek-naar-bedreigd-digitaal-erfgoed-op-fysieke-dragers)
 
