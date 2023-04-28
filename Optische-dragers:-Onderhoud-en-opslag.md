@@ -13,4 +13,4 @@ Meer uitleg hierover vind je op http://www.edavid.be/davidproject/teksten/DAVIDb
 
   * Hier een link naar een video waarin je leert hoe je krasjes van een disc kunt verwijderen: [krasjes verwijderen](https://www.youtube.com/watch?v=JljbeSlAYC0)
 
-Het kan zo zijn dat je cd-rom de tand des tijds niet goed heeft doorstaan en en schades zijn opgetreden. [hier](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/wiki/Optische-dragers:-Schades) een opsomming van de voorkomende schades. 
+Het kan zo zijn dat je cd-rom de tand des tijds niet goed heeft doorstaan en en schades zijn opgetreden. [hier](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Optische-dragers:-Schades) een opsomming van de voorkomende schades. 
