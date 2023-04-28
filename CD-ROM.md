@@ -18,7 +18,7 @@ Bovenstaande beschrijving is afkomstig van de [wiki van Project CEST](https://ww
 
 Geen enkele fysieke drager is geschikt voor lange termijn opslag. Op korte of lange termijn zal de informatie op de drager dus veiliggesteld moeten worden. Hoe eerder hiermee begonnen wordt, hoe groter de kans op succes. 
 
-Om een cd-rom uit te kunnen lezen is hardware en software nodig. De hardware omvat een drive voor optische discs. Dit kan zowel een interne als een externe drive zijn. Daarnaast is er software nodig om disk images te maken. Lees de uitleg [hier](https://github.com/nielskomen/Schade-Atlas-Fysieke-dragers/wiki/Disk-Imaging). 
+Om een cd-rom uit te kunnen lezen is hardware en software nodig. De hardware omvat een drive voor optische discs. Dit kan zowel een interne als een externe drive zijn. Daarnaast is er software nodig om disk images te maken. Lees de uitleg [hier](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Disk-Imaging). 
 
 Enkele organisaties in het Netwerk hebben verwerkingsstraten ingericht om cd-roms uit te lezen en disk images te maken. Twee van deze organisaties (de Koninklijke Biliotheek en Memoo) hebben hun workflow vastgelegd, zodat andere erfgoedinstellingen deze opzet kunnen nabouwen. Dit vereist wel enige technische kennis. Hieronder de verwijzingen naar deze workflows:
 
