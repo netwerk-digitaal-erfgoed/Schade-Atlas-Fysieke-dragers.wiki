@@ -1,6 +1,6 @@
 ## Beschrijving van de drager
 
-n de jaren '80 ontstonden verschillende formaten diskettes met als doel om compactere drives en computers te kunnen ontwikkelen. Bestaat in verschillende vormen: enkelzijdig of dubbelzijdig en wisselende opslagcapaciteiten afhankelijk van het type besturingssysteem op de computer dat gebruikt werd. Het meest voorkomende type diskette vanaf het midden van de jaren 90 was de microfloppy HD met de bekende 1.44MB aan opslagcapaciteit. Compatibel met zowel Mac als Windows.
+In de jaren '80 ontstonden verschillende formaten diskettes met als doel om compactere drives en computers te kunnen ontwikkelen. Bestaat in verschillende vormen: enkelzijdig of dubbelzijdig en wisselende opslagcapaciteiten afhankelijk van het type besturingssysteem op de computer dat gebruikt werd. Het meest voorkomende type diskette vanaf het midden van de jaren 90 was de microfloppy HD met de bekende 1.44MB aan opslagcapaciteit. Compatibel met zowel Mac als Windows.
 
 * Periode: vanaf 1987 tot late jaren 2000
 * Afmetingen:
