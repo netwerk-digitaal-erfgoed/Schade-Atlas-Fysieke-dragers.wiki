@@ -39,8 +39,8 @@ Nadat je de informatie van de drager hebt uitgelezen is de volgende stap het pre
 
 ## Onderhoud en opslag
 
-Zoals aangegeven is geen enkele fysieke drager een veilig medium voor lange termijn opslag. Maak er dus werk van om de informatie op je drager veilig te stellen. is dit niet direct mogelijk? Gebruik dan de tips voor onderhoud en opslag [op deze pagina](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Diskette-3.5%22/Schade-Atlas-Fysieke-dragers/wiki/Magnetische-dragers:-Onderhoud-en-opslag).
+Zoals aangegeven is geen enkele fysieke drager een veilig medium voor lange termijn opslag. Maak er dus werk van om de informatie op je drager veilig te stellen. is dit niet direct mogelijk? Gebruik dan de tips voor onderhoud en opslag [op deze pagina](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Magnetische-dragers:-Onderhoud-en-opslag).
 
 ## Voorkomende schades
 
-Daarnaast kan het zo zijn dat je diskette de tand des tijds niet goed heeft doorstaan en en schades zijn opgetreden. Op [deze pagina](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Diskette-3.5%22/Schade-Atlas-Fysieke-dragers/wiki/Magnetische-dragers:-Schades) een opsomming van de voorkomende schades.
+Daarnaast kan het zo zijn dat je diskette de tand des tijds niet goed heeft doorstaan en en schades zijn opgetreden. Op [deze pagina](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Magnetische-dragers:-Schades) een opsomming van de voorkomende schades.
