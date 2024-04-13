@@ -19,7 +19,7 @@ Bovenstaande beschrijving is afkomstig van de [wiki van Project CEST](https://ww
 
 Geen enkele fysieke drager is geschikt voor lange termijn opslag. Op korte of lange termijn zal de informatie op de drager dus veiliggesteld moeten worden. Hoe eerder hiermee begonnen wordt, hoe groter de kans op succes. 
 
-Om een diskette uit te kunnen lezen is hardware en software nodig. De hardware omvat een 'floppydrive'. Dit kan zowel een intern als een externe drive zijn. Meest gangbaar is om software te gebruiken die geschikt is om 'disk images' te maken, bijvoorbeeld BitCutator. Lees de uitleg [hier](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Diskette-3.5%22/Schade-Atlas-Fysieke-dragers/wiki/Disk-Imaging). 
+Om een diskette uit te kunnen lezen is hardware en software nodig. De hardware omvat een 'floppydrive'. Dit kan zowel een intern als een externe drive zijn. Meest gangbaar is om software te gebruiken die geschikt is om 'disk images' te maken, bijvoorbeeld BitCutator. Lees de uitleg [hier](https://github.com/netwerk-digitaal-erfgoed/Schade-Atlas-Fysieke-dragers/wiki/Disk-Imaging). 
 
 Enkele organisaties in het Netwerk hebben verwerkingsstraten ingericht om diskettes uit te lezen en disk images te maken. Twee van deze organisaties (de Koninklijke Biliotheek en Memoo) hebben hun workflow vastgelegd, zodat andere erfgoedinstellingen deze opzet kunnen nabouwen. Dit vereist wel enige technische kennis. Hieronder de verwijzingen naar deze workflows:
 
