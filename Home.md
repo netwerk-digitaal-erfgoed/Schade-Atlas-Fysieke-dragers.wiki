@@ -1,3 +1,5 @@
+# ⚠️ Deze wiki is vervallen. De nieuwe versie vind je op https://netwerkdigitaalerfgoed.nl/schadeatlas-fysieke-dragers/
+
 **Deze wiki is er om jou te helpen als je niet precies weet wat je met je collectie floppy's, cd-roms, audio-cd's, dvd's of andere fysieke dragers van digitale informatie aan moet.**
 
 De wiki heeft de volgende doelstellingen:
